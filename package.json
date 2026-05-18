@@ -1,0 +1,14 @@
+{
+  "name": "market-sentiment-tracker",
+  "version": "0.1.0",
+  "description": "Multi-source market sentiment tracker for A-shares, HK stocks, and US equities",
+  "main": "src/cli.py",
+  "scripts": {
+    "start": "python src/cli.py",
+    "test": "pytest tests/ -v",
+    "lint": "ruff check src/"
+  },
+  "engines": {
+    "python": ">=3.10"
+  }
+}
