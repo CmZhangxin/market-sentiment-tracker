@@ -3,9 +3,17 @@
 from __future__ import annotations
 
 import os
+from dataclasses import dataclass
 from typing import Optional
 
-from .models import AnalysisResult
+
+@dataclass
+class AnalysisResult:
+    """NLP分析结果"""
+    score: float  # -100 to +100
+    label: str  # bullish / bearish / neutral
+    label_zh: str  # 看涨 / 看跌 / 中性
+    confidence: float  # 0 to 1
 
 
 class SentimentAnalyzer:
